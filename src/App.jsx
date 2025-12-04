@@ -26,7 +26,7 @@ setTimeout(() => {
     <>
          <Routes>
           <Route path='/' element={loading?<Preloader/>:<Home/>} />
-           <Route path='/login' element={<Auth/>} />
+          <Route path='/login' element={<Auth/>} />
           <Route path='/register' element={<Auth insideRegister={true} />} />
           <Route path='/contact' element={<Contact/>} />
           <Route path='/books' element={<Books/>} />
